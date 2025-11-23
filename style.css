@@ -1,0 +1,17 @@
+body {
+    background-color: rgb(223, 223, 223);
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 5%;
+}
+h1 {
+    color:darkcyan;
+    text-align: center;
+}
+
+table, th, td {
+  border: 1px solid white;
+  border-collapse: collapse;
+}
+th, td {
+  background-color: #96D4D4;
+}
